@@ -1,0 +1,22 @@
+{
+  "feishu": {
+    "space_id": "YOUR_SPACE_ID",
+    "nodes": {
+      "daily_report":    "YOUR_DAILY_REPORT_NODE_TOKEN",
+      "company_tracker": "YOUR_COMPANY_TRACKER_NODE_TOKEN",
+      "research_papers": "YOUR_RESEARCH_PAPERS_NODE_TOKEN",
+      "product_release": "YOUR_PRODUCT_RELEASE_NODE_TOKEN",
+      "conference_news": "YOUR_CONFERENCE_NEWS_NODE_TOKEN",
+      "my_thoughts":     "YOUR_MY_THOUGHTS_NODE_TOKEN",
+      "system_config":   "YOUR_SYSTEM_CONFIG_NODE_TOKEN"
+    }
+  },
+  "system": {
+    "max_items_per_platform": 15,
+    "min_relevance_score": 0.5,
+    "summary_min_length": 100,
+    "summary_max_length": 250,
+    "article_min_length": 600,
+    "daily_report_archive_days": 30
+  }
+}
