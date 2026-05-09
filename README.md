@@ -34,9 +34,9 @@
 git clone https://github.com/icey13102040319-dotcom/ai-insight-crawler \
   ~/.claude/skills/ai-insight-crawler
 
-# Windows
-git clone https://github.com/icey13102040319-dotcom/ai-insight-crawler \
-  %USERPROFILE%\.claude\skills\ai-insight-crawler
+# Windows (PowerShell)
+git clone https://github.com/icey13102040319-dotcom/ai-insight-crawler `
+  "$env:USERPROFILE\.claude\skills\ai-insight-crawler"
 ```
 
 ### 3. 配置飞书知识库
